@@ -1,20 +1,25 @@
 
 <div align="center">
 
-# SYSTEMS & NETWORKING
+# LAURA SALAS ARRABAL
 
-### Cloud Infrastructure · Cybersecurity · Automation
+### SYSTEMS & NETWORKING
 
-![ASIR](https://img.shields.io/badge/ASIR-SYSTEMS_ADMINISTRATION-8B5CF6?style=for-the-badge)
-![Linux](https://img.shields.io/badge/LINUX-INFRASTRUCTURE-18181B?style=for-the-badge&logo=linux&logoColor=white)
-![Learning](https://img.shields.io/badge/ALWAYS-LEARNING-6366F1?style=for-the-badge)
+#### Cloud Infrastructure · Cybersecurity · Automation
 
-<p>
-  <a href="#03--technical-projects">Proyectos</a> •
-  <a href="#02--technology-stack">Tecnologías</a> •
-  <a href="#04--featured-repository">Documentación</a> •
-  <a href="#06--portfolio">Portfolio</a>
-</p>
+![ASIR](https://img.shields.io/badge/ASIR-STUDENT-8B5CF6?style=for-the-badge)
+![Linux](https://img.shields.io/badge/LINUX-ADMINISTRATION-111827?style=for-the-badge)
+![Cloud](https://img.shields.io/badge/CLOUD-INFRASTRUCTURE-2563EB?style=for-the-badge)
+
+<br>
+
+<a href="https://laurasalasarrabal.github.io/">
+<img src="https://img.shields.io/badge/VISIT_MY_PORTFOLIO-7C3AED?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="https://asir-knowledge-base.gitbook.io/asir-knowledge-base-docs/">
+<img src="https://img.shields.io/badge/TECHNICAL_DOCUMENTATION-2563EB?style=for-the-badge&logo=gitbook&logoColor=white"/>
+</a>
 
 </div>
 
@@ -22,214 +27,204 @@
 
 ## 01 · About me
 
-Estudiante de Administración de Sistemas Informáticos en Red (ASIR), con interés en la administración de sistemas, la infraestructura cloud, la seguridad informática y la automatización.
+Estudiante de Administración de Sistemas Informáticos en Red (ASIR), interesada en la administración de sistemas, la seguridad informática, la computación en la nube y la automatización de infraestructuras.
 
-Este espacio reúne mis proyectos técnicos, laboratorios, scripts y documentación, desarrollados en entornos reales y virtualizados.
+Este espacio reúne mis proyectos técnicos, laboratorios y conocimientos adquiridos durante mi formación.
 
-- Administración de sistemas Linux y Windows.
-- Despliegue de servicios e infraestructura cloud.
-- Virtualización y gestión de contenedores.
-- Seguridad perimetral y administración de redes.
-- Automatización mediante scripts.
-- Documentación técnica y gestión del conocimiento.
-
-> Building knowledge. Automating systems. Securing infrastructure.
+Mi objetivo es continuar desarrollando competencias en el diseño, despliegue, administración y protección de infraestructuras informáticas.
 
 ---
 
-## 02 · Technology Stack
+## 02 · Technical specializations
 
-<div align="center">
+### 🛡️ Network Security
 
-### Operating Systems
+Administración de redes, autenticación segura, bastionado de sistemas, cortafuegos y seguridad perimetral.
 
-<img src="https://skillicons.dev/icons?i=linux,ubuntu,debian,redhat,windows&theme=dark" alt="Operating Systems"/>
+**SSH · Linux · iptables · TCP/IP · Security**
 
-### Infrastructure & Cloud
-
-<img src="https://skillicons.dev/icons?i=docker,nginx,aws&theme=dark" alt="Infrastructure and Cloud"/>
-
-### Automation & Development
-
-<img src="https://skillicons.dev/icons?i=bash,powershell,html,css&theme=dark" alt="Automation and Development"/>
-
-### Databases & Documentation
-
-<img src="https://skillicons.dev/icons?i=mysql,postgres,git,github,md,vscode&theme=dark" alt="Databases and Documentation"/>
-
-<br>
-
-![Oracle Cloud](https://img.shields.io/badge/Oracle_Cloud-F80000?style=for-the-badge&logo=oracle&logoColor=white)
-![VMware](https://img.shields.io/badge/VMware-607078?style=for-the-badge&logo=vmware&logoColor=white)
-![Proxmox](https://img.shields.io/badge/Proxmox-E57000?style=for-the-badge&logo=proxmox&logoColor=white)
-![Rocky Linux](https://img.shields.io/badge/Rocky_Linux-10B981?style=for-the-badge&logo=rockylinux&logoColor=white)
-![Apache](https://img.shields.io/badge/Apache-D22128?style=for-the-badge&logo=apache&logoColor=white)
-![Portainer](https://img.shields.io/badge/Portainer-13BEF9?style=for-the-badge&logo=portainer&logoColor=white)
-![GitBook](https://img.shields.io/badge/GitBook-3884FF?style=for-the-badge&logo=gitbook&logoColor=white)
-![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white)
-
-</div>
+[Explore Network Security →](https://github.com/laurasalasarrabal/network-security)
 
 ---
 
-## 03 · Technical Projects
+### ☁️ Cloud Infrastructure
 
-Colección de proyectos y laboratorios técnicos organizados por áreas de especialización.
+Administración de servidores cloud, virtualización y despliegue de aplicaciones mediante contenedores.
 
-### 🛡️ Security & Networking
+**Oracle Cloud · OVHcloud · Docker · Proxmox · VMware**
 
-| Proyecto | Tecnologías | Área |
-| :--- | :--- | :--- |
-| P4 · Exprimiendo SSH | SSH, Linux, túneles y claves | Acceso seguro |
-| P8 · Bastionado y observabilidad | Linux, seguridad y monitorización | Hardening |
-| P13 · Seguridad perimetral | OCI, iptables y Router Linux | Seguridad de red |
+[Explore Cloud Infrastructure →](https://github.com/laurasalasarrabal/cloud-infrastructure)
 
-### ☁️ Cloud & Virtualization
-
-| Proyecto | Tecnologías | Área |
-| :--- | :--- | :--- |
-| P9 · Docker en instancias OCI | Docker, Oracle Cloud | Contenedores |
-| P10 · VPS y dominios | VPS, DNS, Linux | Cloud Computing |
-| P12 · Infraestructura y proxy inverso | Nginx, Apache, HTTPS | Infraestructura web |
+---
 
 ### 🖥️ Systems Administration
 
-| Proyecto | Tecnologías | Área |
-| :--- | :--- | :--- |
-| P5 · Apache Guacamole | Rocky Linux, Tomcat, MariaDB | Acceso remoto |
-| Active Directory | Windows Server, PowerShell | Administración |
-| Virtualización de sistemas | VMware, Proxmox, VirtualBox | Virtualización |
+Administración de sistemas Linux y Windows, gestión de servicios, usuarios y plataformas de acceso remoto.
 
-### 📚 Knowledge Management
+**Linux · Windows Server · Active Directory · Apache Guacamole**
 
-| Proyecto | Tecnologías | Área |
-| :--- | :--- | :--- |
-| [PI-1 · ASIR Knowledge Base](https://github.com/laurasalasarrabal/asir-knowledge-base) | Wiki.js, BookStack, GitBook | Documentación técnica |
+[Explore Systems Administration →](https://github.com/laurasalasarrabal/systems-administration)
+
+---
 
 ### 🌐 Web Infrastructure
 
-| Proyecto | Tecnologías | Área |
-| :--- | :--- | :--- |
-| Entornos de desarrollo web | WampServer, Apache, PHP | Desarrollo web |
-| Publicación segura de servicios | Nginx Proxy Manager, HTTPS | Proxy inverso |
-| Gestión de dominios | DNS, certificados SSL/TLS | Servicios web |
+Administración de servidores web, publicación de aplicaciones, gestión de dominios y configuración de conexiones seguras.
+
+**Apache · Nginx · HTTPS · DNS · PHP · JavaScript**
+
+[Explore Web Infrastructure →](https://github.com/laurasalasarrabal/web-infrastructure)
+
+---
 
 ### ⚙️ Automation & Scripting
 
-| Tecnología | Aplicación |
-| :--- | :--- |
-| Bash | Automatización de sistemas Linux |
-| PowerShell | Administración de sistemas Windows |
-| Docker Compose | Despliegue de aplicaciones y servicios |
-| Markdown | Documentación técnica |
-| YAML | Configuración de infraestructura |
+Automatización de tareas administrativas, gestión de procesos y servicios, y preparación de infraestructuras.
+
+**Bash · PowerShell · Docker Compose · YAML**
+
+[Explore Automation & Scripting →](https://github.com/laurasalasarrabal/automation-scripts)
 
 ---
 
-## 04 · Featured Repository
+### 📚 Knowledge Management
+
+Implementación de plataformas de documentación técnica y gestión centralizada del conocimiento.
+
+**Wiki.js · BookStack · PostgreSQL · MariaDB · GitBook**
+
+[Explore ASIR Knowledge Base →](https://github.com/laurasalasarrabal/asir-knowledge-base)
+
+---
+
+## 03 · Technology stack
+
+### Operating systems
 
 <div align="center">
 
-### ASIR KNOWLEDGE BASE
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Debian](https://img.shields.io/badge/Debian-A81D33?style=for-the-badge&logo=debian&logoColor=white)
+![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
+![Rocky Linux](https://img.shields.io/badge/Rocky_Linux-10B981?style=for-the-badge&logo=rockylinux&logoColor=white)
+![Windows Server](https://img.shields.io/badge/Windows_Server-0078D4?style=for-the-badge)
 
-**Technical Documentation & Knowledge Management**
+</div>
 
-Plataforma de documentación técnica y gestión del conocimiento basada en herramientas colaborativas y servicios autohospedados.
+### Cloud & virtualization
 
-![BookStack](https://img.shields.io/badge/BookStack-0288D1?style=for-the-badge&logo=bookstack&logoColor=white)
-![Wiki.js](https://img.shields.io/badge/Wiki.js-1976D2?style=for-the-badge)
+<div align="center">
+
+![Oracle Cloud](https://img.shields.io/badge/Oracle_Cloud-F80000?style=for-the-badge)
+![OVHcloud](https://img.shields.io/badge/OVHcloud-123F6D?style=for-the-badge)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![GitBook](https://img.shields.io/badge/GitBook-3884FF?style=for-the-badge&logo=gitbook&logoColor=white)
+![VMware](https://img.shields.io/badge/VMware-607078?style=for-the-badge&logo=vmware&logoColor=white)
+![Proxmox](https://img.shields.io/badge/Proxmox-E57000?style=for-the-badge&logo=proxmox&logoColor=white)
 
 </div>
 
-#### Project overview
-
-- Despliegue de BookStack y Wiki.js.
-- Gestión de contenedores mediante Docker.
-- Documentación centralizada con GitBook.
-- Diagramas de arquitectura mediante Mermaid.
-- Automatización del despliegue mediante scripts Bash.
-- Gestión de documentación mediante Git y GitHub.
+### Networking & security
 
 <div align="center">
 
-<a href="https://github.com/laurasalasarrabal/asir-knowledge-base">
-<img src="https://img.shields.io/badge/EXPLORE_REPOSITORY-18181B?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+![SSH](https://img.shields.io/badge/OpenSSH-181717?style=for-the-badge)
+![iptables](https://img.shields.io/badge/iptables-8B5CF6?style=for-the-badge)
+![DNS](https://img.shields.io/badge/DNS-2563EB?style=for-the-badge)
+![HTTPS](https://img.shields.io/badge/HTTPS-10B981?style=for-the-badge)
+![Lets Encrypt](https://img.shields.io/badge/Let's_Encrypt-003A70?style=for-the-badge&logo=letsencrypt&logoColor=white)
 
-<a href="https://asir-knowledge-base.gitbook.io/asir-knowledge-base-docs/">
-<img src="https://img.shields.io/badge/TECHNICAL_DOCUMENTATION-7C3AED?style=for-the-badge&logo=gitbook&logoColor=white"/>
-</a>
+</div>
+
+### Web & databases
+
+<div align="center">
+
+![Apache](https://img.shields.io/badge/Apache-D22128?style=for-the-badge&logo=apache&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+
+</div>
+
+### Development & automation
+
+<div align="center">
+
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 </div>
 
 ---
 
-## 05 · Areas of Interest
+## 04 · Featured projects
 
-<div align="center">
-
-| ☁️ Infrastructure | 🛡️ Security | ⚙️ Automation |
-| :---: | :---: | :---: |
-| Cloud Computing | Network Security | Bash Scripting |
-| Virtualization | System Hardening | PowerShell |
-| Containerization | Access Control | Docker Compose |
-| High Availability | Firewalls | Infrastructure Management |
-| Linux Servers | Secure Connections | Service Deployment |
-
-</div>
+| Project | Description | Repository |
+| :--- | :--- | :--- |
+| ASIR Knowledge Base | Plataforma de gestión del conocimiento | [View project](https://github.com/laurasalasarrabal/asir-knowledge-base) |
+| Technical Portfolio | Portfolio profesional interactivo | [View project](https://github.com/laurasalasarrabal/laurasalasarrabal.github.io) |
+| Network Security | Seguridad y protección de infraestructuras | [View projects](https://github.com/laurasalasarrabal/network-security) |
+| Cloud Infrastructure | Docker, cloud y virtualización | [View projects](https://github.com/laurasalasarrabal/cloud-infrastructure) |
+| Systems Administration | Administración Linux y Windows | [View projects](https://github.com/laurasalasarrabal/systems-administration) |
+| Web Infrastructure | Servidores web y proxy inverso | [View projects](https://github.com/laurasalasarrabal/web-infrastructure) |
+| Automation & Scripting | Bash y PowerShell | [View projects](https://github.com/laurasalasarrabal/automation-scripts) |
 
 ---
 
-## 06 · Portfolio
+## 05 · Technical workflow
 
-<div align="center">
+```mermaid
+flowchart LR
+    A[Design] --> B[Deploy]
+    B --> C[Configure]
+    C --> D[Secure]
+    D --> E[Monitor]
+    E --> F[Document]
 
-### Explore my technical projects
-
-**Systems · Networking · Cloud · Security**
-
-Portfolio web actualmente en desarrollo.
-
-Próximamente, un espacio dedicado a proyectos, laboratorios, documentación y automatización de sistemas.
-
-<a href="https://github.com/laurasalasarrabal?tab=repositories">
-<img src="https://img.shields.io/badge/VIEW_ALL_REPOSITORIES-7C3AED?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</div>
-
----
-
-## 07 · Continuous Learning
-
-```text
-$ whoami
-  Systems Administration Student
-
-$ interests
-  Linux | Cloud | Networking | Security
-
-$ mission
-  Learn. Build. Automate. Improve.
-
-$ status
-  Always learning...
+    style A fill:#312e81,color:#fff
+    style B fill:#4338ca,color:#fff
+    style C fill:#6d28d9,color:#fff
+    style D fill:#7c3aed,color:#fff
+    style E fill:#2563eb,color:#fff
+    style F fill:#047857,color:#fff
 ```
 
 ---
 
+## 06 · Currently learning
+
+- Advanced Linux Administration.
+- Cloud Infrastructure & Virtualization.
+- Network Security & System Hardening.
+- Infrastructure Automation.
+- Secure Web Deployment.
+- Technical Documentation.
+
+---
+
+## 07 · Portfolio & documentation
+
 <div align="center">
 
-### LEARN · BUILD · AUTOMATE
-
-*Building knowledge, one project at a time.*
-
-![Systems](https://img.shields.io/badge/SYSTEMS-8B5CF6?style=flat-square)
-![Networking](https://img.shields.io/badge/NETWORKING-6366F1?style=flat-square)
-![Cloud](https://img.shields.io/badge/CLOUD-7C3AED?style=flat-square)
-![Security](https://img.shields.io/badge/SECURITY-4F46E5?style=flat-square)
+| Technical Portfolio | Knowledge Base | Documentation |
+| :---: | :---: | :---: |
+| [🌐 Visit website](https://laurasalasarrabal.github.io/) | [📚 GitHub Repository](https://github.com/laurasalasarrabal/asir-knowledge-base) | [📖 GitBook](https://asir-knowledge-base.gitbook.io/asir-knowledge-base-docs/) |
 
 </div>
 
+---
+
+<div align="center">
+
+### SYSTEMS · CLOUD · SECURITY · AUTOMATION
+
+**Learning continuously. Building infrastructure. Creating solutions.**
+
+![Status](https://img.shields.io/badge/STATUS-CONTINUOUS_LEARNING-10B981?style=for-the-badge)
+
+</div>
