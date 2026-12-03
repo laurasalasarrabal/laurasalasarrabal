@@ -1,7 +1,7 @@
 
 <div align="center">
 
-# LAURA SALAS ARRABAL
+# LAURA SALAS 
 
 ### SYSTEMS & NETWORKING
 
